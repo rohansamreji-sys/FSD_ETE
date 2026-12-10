@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f7f4; color: #202522; font-family: "DM Sans", sans-serif; }
+h1,h2,h3,.brand { font-family: "Manrope", sans-serif; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #c9f0df; }
+
+.field { width: 100%; border: 1px solid #e7e5e4; border-radius: 12px; padding: 12px 14px; background: #fafaf9; outline: none; font-size: 14px; transition: .15s; }
+.field:focus { background: white; border-color: #6ba98d; box-shadow: 0 0 0 3px rgba(16, 120, 76, .08); }
+.line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
