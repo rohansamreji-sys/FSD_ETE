@@ -1,5 +1,13 @@
 # Circle – Community Discussion Platform
 
+
+## Live Deployment
+
+🌐 **Live Website:** - https://circle-frontend-3go3.onrender.com/
+
+🚀 **Frontend:** React + Vite  
+⚙️ **Backend:** Node.js + Express  
+🗄️ **Database:** MongoDB Atlas
 A small Reddit-inspired full-stack application built for the Full Stack Development practical examination.
 
 ## Features
@@ -74,4 +82,3 @@ Register an account. The backend inserts a few example discussions automatically
 - This is an examination-sized MVP, not a production Reddit replacement.
 - Authentication is required to create posts, comment, vote, save, and update interests.
 - Votes are stored per user to prevent repeated voting by the same account.
-- Use your own original content and explain the implementation during evaluation.
